@@ -1,0 +1,268 @@
+{
+  "story": {
+    "key": "CHEW-001",
+    "id": "4549dda1-c97e-4f2d-8036-3f35e7bfedd0",
+    "summary": "Add product to cart",
+    "description": "User should be able to search for a dog food product and add it to their cart on Chewy.com",
+    "status": "Open",
+    "assignee": "QA-Team",
+    "created": "2026-03-22T03:56:02.637Z",
+    "updated": "2026-03-22T03:56:02.637Z",
+    "acceptance_criteria": [
+      "User can search for \"Blue Buffalo\" on homepage",
+      "Product details page displays price and ratings",
+      "Add to cart button is visible and clickable",
+      "Cart quantity updates to 1"
+    ]
+  },
+  "test_cases": [
+    {
+      "id": "25bb4f83-a9f9-470b-b0de-9b9b282dac1e",
+      "story_key": "CHEW-001",
+      "title": "Test Case: User can search for \"Blue Buffalo\" on homepage",
+      "description": "Verify: User can search for \"Blue Buffalo\" on homepage",
+      "priority": "High",
+      "status": "Draft",
+      "steps": [
+        {
+          "step": 1,
+          "action": "Navigate to Chewy.com homepage",
+          "expectedResult": "Homepage loads successfully"
+        },
+        {
+          "step": 2,
+          "action": "Locate search box",
+          "expectedResult": "Search box is visible and focused"
+        },
+        {
+          "step": 3,
+          "action": "Enter search term from criterion",
+          "expectedResult": "Text appears in search box"
+        },
+        {
+          "step": 4,
+          "action": "Press Enter or click search button",
+          "expectedResult": "Results page loads within 3 seconds"
+        }
+      ],
+      "expectedResult": "User can search for \"Blue Buffalo\" on homepage - PASS",
+      "created": "2026-03-22T04:00:18.755Z",
+      "tags": [
+        "automated",
+        "ui",
+        "chewy"
+      ]
+    },
+    {
+      "id": "2e967600-bc54-40a3-8798-cef80c828756",
+      "story_key": "CHEW-001",
+      "title": "Test Case: Product details page displays price and ratings",
+      "description": "Verify: Product details page displays price and ratings",
+      "priority": "High",
+      "status": "Draft",
+      "steps": [
+        {
+          "step": 1,
+          "action": "Navigate to relevant page",
+          "expectedResult": "Page loads successfully"
+        },
+        {
+          "step": 2,
+          "action": "Perform action per criterion: Product details page displays price and ratings",
+          "expectedResult": "Action completes without errors"
+        },
+        {
+          "step": 3,
+          "action": "Verify result",
+          "expectedResult": "Product details page displays price and ratings"
+        }
+      ],
+      "expectedResult": "Product details page displays price and ratings - PASS",
+      "created": "2026-03-22T04:00:18.755Z",
+      "tags": [
+        "automated",
+        "ui",
+        "chewy"
+      ]
+    },
+    {
+      "id": "427ff6bd-c4d7-44ff-811c-f1d263c32143",
+      "story_key": "CHEW-001",
+      "title": "Test Case: Add to cart button is visible and clickable",
+      "description": "Verify: Add to cart button is visible and clickable",
+      "priority": "High",
+      "status": "Draft",
+      "steps": [
+        {
+          "step": 1,
+          "action": "Select a product",
+          "expectedResult": "Product details page displays"
+        },
+        {
+          "step": 2,
+          "action": "Verify Add to Cart button is visible",
+          "expectedResult": "Button is clickable and enabled"
+        },
+        {
+          "step": 3,
+          "action": "Click Add to Cart button",
+          "expectedResult": "Success notification appears"
+        },
+        {
+          "step": 4,
+          "action": "Verify cart count increases",
+          "expectedResult": "Cart icon shows updated quantity"
+        }
+      ],
+      "expectedResult": "Add to cart button is visible and clickable - PASS",
+      "created": "2026-03-22T04:00:18.755Z",
+      "tags": [
+        "automated",
+        "ui",
+        "chewy"
+      ]
+    },
+    {
+      "id": "39b26953-f1ac-4778-83aa-b3d96dacc16e",
+      "story_key": "CHEW-001",
+      "title": "Test Case: Cart quantity updates to 1",
+      "description": "Verify: Cart quantity updates to 1",
+      "priority": "High",
+      "status": "Draft",
+      "steps": [
+        {
+          "step": 1,
+          "action": "Navigate to relevant page",
+          "expectedResult": "Page loads successfully"
+        },
+        {
+          "step": 2,
+          "action": "Perform action per criterion: Cart quantity updates to 1",
+          "expectedResult": "Action completes without errors"
+        },
+        {
+          "step": 3,
+          "action": "Verify result",
+          "expectedResult": "Cart quantity updates to 1"
+        }
+      ],
+      "expectedResult": "Cart quantity updates to 1 - PASS",
+      "created": "2026-03-22T04:00:18.755Z",
+      "tags": [
+        "automated",
+        "ui",
+        "chewy"
+      ]
+    },
+    {
+      "id": "3dfbe32e-07ad-448d-83f5-1110f6730d16",
+      "story_key": "CHEW-001",
+      "title": "Test with slow network",
+      "description": "Verify functionality works with network throttling",
+      "priority": "Medium",
+      "status": "Draft",
+      "is_edge_case": true,
+      "steps": [
+        {
+          "step": 1,
+          "action": "Apply test condition: Verify functionality works with network throttling",
+          "expectedResult": "Condition applied"
+        },
+        {
+          "step": 2,
+          "action": "Execute main story flow",
+          "expectedResult": "Feature works as expected"
+        }
+      ],
+      "tags": [
+        "automated",
+        "ui",
+        "edge-case",
+        "chewy"
+      ]
+    },
+    {
+      "id": "d4f0080d-431e-4720-8621-19b1b153fb06",
+      "story_key": "CHEW-001",
+      "title": "Test with mobile viewport",
+      "description": "Verify responsive design works on mobile devices",
+      "priority": "High",
+      "status": "Draft",
+      "is_edge_case": true,
+      "steps": [
+        {
+          "step": 1,
+          "action": "Apply test condition: Verify responsive design works on mobile devices",
+          "expectedResult": "Condition applied"
+        },
+        {
+          "step": 2,
+          "action": "Execute main story flow",
+          "expectedResult": "Feature works as expected"
+        }
+      ],
+      "tags": [
+        "automated",
+        "ui",
+        "edge-case",
+        "chewy"
+      ]
+    },
+    {
+      "id": "0ed59b2b-4044-47d5-ab8f-7fbbe5758723",
+      "story_key": "CHEW-001",
+      "title": "Test with invalid input",
+      "description": "Verify system handles invalid user input gracefully",
+      "priority": "Medium",
+      "status": "Draft",
+      "is_edge_case": true,
+      "steps": [
+        {
+          "step": 1,
+          "action": "Apply test condition: Verify system handles invalid user input gracefully",
+          "expectedResult": "Condition applied"
+        },
+        {
+          "step": 2,
+          "action": "Execute main story flow",
+          "expectedResult": "Feature works as expected"
+        }
+      ],
+      "tags": [
+        "automated",
+        "ui",
+        "edge-case",
+        "chewy"
+      ]
+    },
+    {
+      "id": "c81368ec-a0f7-4093-b8ee-7f8a1c03aa02",
+      "story_key": "CHEW-001",
+      "title": "Test with rapid clicks",
+      "description": "Verify system prevents duplicate submissions with double-click",
+      "priority": "Low",
+      "status": "Draft",
+      "is_edge_case": true,
+      "steps": [
+        {
+          "step": 1,
+          "action": "Apply test condition: Verify system prevents duplicate submissions with double-click",
+          "expectedResult": "Condition applied"
+        },
+        {
+          "step": 2,
+          "action": "Execute main story flow",
+          "expectedResult": "Feature works as expected"
+        }
+      ],
+      "tags": [
+        "automated",
+        "ui",
+        "edge-case",
+        "chewy"
+      ]
+    }
+  ],
+  "generated": "2026-03-22T04:00:18.755Z",
+  "total_count": 8
+}

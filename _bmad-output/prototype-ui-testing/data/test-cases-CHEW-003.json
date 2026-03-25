@@ -1,0 +1,273 @@
+{
+  "story": {
+    "key": "CHEW-003",
+    "id": "9558497f-f238-47b0-99ea-12881a26000a",
+    "summary": "Product filtering by category",
+    "description": "User should be able to filter products by category and price range",
+    "status": "Open",
+    "assignee": "QA-Team",
+    "created": "2026-03-22T03:56:02.637Z",
+    "updated": "2026-03-22T03:56:02.637Z",
+    "acceptance_criteria": [
+      "Category filter dropdown is accessible",
+      "Price range slider works smoothly",
+      "Filtered results load within 3 seconds",
+      "Applied filters display in filter bar"
+    ]
+  },
+  "test_cases": [
+    {
+      "id": "da4afbb9-b216-4503-b195-59639a26819d",
+      "story_key": "CHEW-003",
+      "title": "Test Case: Category filter dropdown is accessible",
+      "description": "Verify: Category filter dropdown is accessible",
+      "priority": "High",
+      "status": "Draft",
+      "steps": [
+        {
+          "step": 1,
+          "action": "Navigate to products page",
+          "expectedResult": "Products list displays"
+        },
+        {
+          "step": 2,
+          "action": "Open filter menu",
+          "expectedResult": "Filter options are visible"
+        },
+        {
+          "step": 3,
+          "action": "Apply filter",
+          "expectedResult": "Filter selection is saved"
+        },
+        {
+          "step": 4,
+          "action": "Verify results update",
+          "expectedResult": "Only filtered products display"
+        }
+      ],
+      "expectedResult": "Category filter dropdown is accessible - PASS",
+      "created": "2026-03-22T04:00:18.759Z",
+      "tags": [
+        "automated",
+        "ui",
+        "chewy"
+      ]
+    },
+    {
+      "id": "2c2301ec-005e-440b-8999-3b5379b8b2b1",
+      "story_key": "CHEW-003",
+      "title": "Test Case: Price range slider works smoothly",
+      "description": "Verify: Price range slider works smoothly",
+      "priority": "High",
+      "status": "Draft",
+      "steps": [
+        {
+          "step": 1,
+          "action": "Navigate to relevant page",
+          "expectedResult": "Page loads successfully"
+        },
+        {
+          "step": 2,
+          "action": "Perform action per criterion: Price range slider works smoothly",
+          "expectedResult": "Action completes without errors"
+        },
+        {
+          "step": 3,
+          "action": "Verify result",
+          "expectedResult": "Price range slider works smoothly"
+        }
+      ],
+      "expectedResult": "Price range slider works smoothly - PASS",
+      "created": "2026-03-22T04:00:18.759Z",
+      "tags": [
+        "automated",
+        "ui",
+        "chewy"
+      ]
+    },
+    {
+      "id": "3ef24de5-7edd-42a3-b615-b5139713d480",
+      "story_key": "CHEW-003",
+      "title": "Test Case: Filtered results load within 3 seconds",
+      "description": "Verify: Filtered results load within 3 seconds",
+      "priority": "High",
+      "status": "Draft",
+      "steps": [
+        {
+          "step": 1,
+          "action": "Navigate to products page",
+          "expectedResult": "Products list displays"
+        },
+        {
+          "step": 2,
+          "action": "Open filter menu",
+          "expectedResult": "Filter options are visible"
+        },
+        {
+          "step": 3,
+          "action": "Apply filter",
+          "expectedResult": "Filter selection is saved"
+        },
+        {
+          "step": 4,
+          "action": "Verify results update",
+          "expectedResult": "Only filtered products display"
+        }
+      ],
+      "expectedResult": "Filtered results load within 3 seconds - PASS",
+      "created": "2026-03-22T04:00:18.759Z",
+      "tags": [
+        "automated",
+        "ui",
+        "chewy"
+      ]
+    },
+    {
+      "id": "e2e9da00-034d-42b3-99c5-aa2f6825baea",
+      "story_key": "CHEW-003",
+      "title": "Test Case: Applied filters display in filter bar",
+      "description": "Verify: Applied filters display in filter bar",
+      "priority": "High",
+      "status": "Draft",
+      "steps": [
+        {
+          "step": 1,
+          "action": "Navigate to products page",
+          "expectedResult": "Products list displays"
+        },
+        {
+          "step": 2,
+          "action": "Open filter menu",
+          "expectedResult": "Filter options are visible"
+        },
+        {
+          "step": 3,
+          "action": "Apply filter",
+          "expectedResult": "Filter selection is saved"
+        },
+        {
+          "step": 4,
+          "action": "Verify results update",
+          "expectedResult": "Only filtered products display"
+        }
+      ],
+      "expectedResult": "Applied filters display in filter bar - PASS",
+      "created": "2026-03-22T04:00:18.759Z",
+      "tags": [
+        "automated",
+        "ui",
+        "chewy"
+      ]
+    },
+    {
+      "id": "f9155a10-0297-4fca-8300-cd25d733e887",
+      "story_key": "CHEW-003",
+      "title": "Test with slow network",
+      "description": "Verify functionality works with network throttling",
+      "priority": "Medium",
+      "status": "Draft",
+      "is_edge_case": true,
+      "steps": [
+        {
+          "step": 1,
+          "action": "Apply test condition: Verify functionality works with network throttling",
+          "expectedResult": "Condition applied"
+        },
+        {
+          "step": 2,
+          "action": "Execute main story flow",
+          "expectedResult": "Feature works as expected"
+        }
+      ],
+      "tags": [
+        "automated",
+        "ui",
+        "edge-case",
+        "chewy"
+      ]
+    },
+    {
+      "id": "fdcc0d7c-3dd5-4721-8d89-4b843969a20a",
+      "story_key": "CHEW-003",
+      "title": "Test with mobile viewport",
+      "description": "Verify responsive design works on mobile devices",
+      "priority": "High",
+      "status": "Draft",
+      "is_edge_case": true,
+      "steps": [
+        {
+          "step": 1,
+          "action": "Apply test condition: Verify responsive design works on mobile devices",
+          "expectedResult": "Condition applied"
+        },
+        {
+          "step": 2,
+          "action": "Execute main story flow",
+          "expectedResult": "Feature works as expected"
+        }
+      ],
+      "tags": [
+        "automated",
+        "ui",
+        "edge-case",
+        "chewy"
+      ]
+    },
+    {
+      "id": "a8be8fa5-a3e3-4efb-a38a-fa33e07cdd05",
+      "story_key": "CHEW-003",
+      "title": "Test with invalid input",
+      "description": "Verify system handles invalid user input gracefully",
+      "priority": "Medium",
+      "status": "Draft",
+      "is_edge_case": true,
+      "steps": [
+        {
+          "step": 1,
+          "action": "Apply test condition: Verify system handles invalid user input gracefully",
+          "expectedResult": "Condition applied"
+        },
+        {
+          "step": 2,
+          "action": "Execute main story flow",
+          "expectedResult": "Feature works as expected"
+        }
+      ],
+      "tags": [
+        "automated",
+        "ui",
+        "edge-case",
+        "chewy"
+      ]
+    },
+    {
+      "id": "6b2901a8-11a9-40ef-9792-dd433e68cee8",
+      "story_key": "CHEW-003",
+      "title": "Test with rapid clicks",
+      "description": "Verify system prevents duplicate submissions with double-click",
+      "priority": "Low",
+      "status": "Draft",
+      "is_edge_case": true,
+      "steps": [
+        {
+          "step": 1,
+          "action": "Apply test condition: Verify system prevents duplicate submissions with double-click",
+          "expectedResult": "Condition applied"
+        },
+        {
+          "step": 2,
+          "action": "Execute main story flow",
+          "expectedResult": "Feature works as expected"
+        }
+      ],
+      "tags": [
+        "automated",
+        "ui",
+        "edge-case",
+        "chewy"
+      ]
+    }
+  ],
+  "generated": "2026-03-22T04:00:18.759Z",
+  "total_count": 8
+}

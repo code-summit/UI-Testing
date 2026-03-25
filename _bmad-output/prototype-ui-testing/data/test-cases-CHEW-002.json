@@ -1,0 +1,273 @@
+{
+  "story": {
+    "key": "CHEW-002",
+    "id": "1d058c61-565a-413a-b2ec-0cf9c5a19d6c",
+    "summary": "Checkout flow completion",
+    "description": "User should be able to complete purchase with valid payment information",
+    "status": "Open",
+    "assignee": "QA-Team",
+    "created": "2026-03-22T03:56:02.637Z",
+    "updated": "2026-03-22T03:56:02.637Z",
+    "acceptance_criteria": [
+      "Cart page displays added items correctly",
+      "Checkout button navigates to payment page",
+      "Payment form accepts valid credit card",
+      "Order confirmation page is displayed"
+    ]
+  },
+  "test_cases": [
+    {
+      "id": "aa04d89f-4d0f-4f90-ab44-acb95b58bf1a",
+      "story_key": "CHEW-002",
+      "title": "Test Case: Cart page displays added items correctly",
+      "description": "Verify: Cart page displays added items correctly",
+      "priority": "High",
+      "status": "Draft",
+      "steps": [
+        {
+          "step": 1,
+          "action": "Select a product",
+          "expectedResult": "Product details page displays"
+        },
+        {
+          "step": 2,
+          "action": "Verify Add to Cart button is visible",
+          "expectedResult": "Button is clickable and enabled"
+        },
+        {
+          "step": 3,
+          "action": "Click Add to Cart button",
+          "expectedResult": "Success notification appears"
+        },
+        {
+          "step": 4,
+          "action": "Verify cart count increases",
+          "expectedResult": "Cart icon shows updated quantity"
+        }
+      ],
+      "expectedResult": "Cart page displays added items correctly - PASS",
+      "created": "2026-03-22T04:00:18.758Z",
+      "tags": [
+        "automated",
+        "ui",
+        "chewy"
+      ]
+    },
+    {
+      "id": "556f70da-1c58-49be-955e-4988c8aa38a8",
+      "story_key": "CHEW-002",
+      "title": "Test Case: Checkout button navigates to payment page",
+      "description": "Verify: Checkout button navigates to payment page",
+      "priority": "High",
+      "status": "Draft",
+      "steps": [
+        {
+          "step": 1,
+          "action": "Navigate to shopping cart",
+          "expectedResult": "Cart page displays items"
+        },
+        {
+          "step": 2,
+          "action": "Verify items in cart",
+          "expectedResult": "All items displayed with correct quantities"
+        },
+        {
+          "step": 3,
+          "action": "Click Checkout button",
+          "expectedResult": "Payment page loads"
+        },
+        {
+          "step": 4,
+          "action": "Enter valid payment information",
+          "expectedResult": "Payment form accepts input"
+        },
+        {
+          "step": 5,
+          "action": "Submit order",
+          "expectedResult": "Confirmation page displays"
+        }
+      ],
+      "expectedResult": "Checkout button navigates to payment page - PASS",
+      "created": "2026-03-22T04:00:18.758Z",
+      "tags": [
+        "automated",
+        "ui",
+        "chewy"
+      ]
+    },
+    {
+      "id": "1adf3eac-9a19-4197-8f9e-991ed1d276ee",
+      "story_key": "CHEW-002",
+      "title": "Test Case: Payment form accepts valid credit card",
+      "description": "Verify: Payment form accepts valid credit card",
+      "priority": "High",
+      "status": "Draft",
+      "steps": [
+        {
+          "step": 1,
+          "action": "Navigate to relevant page",
+          "expectedResult": "Page loads successfully"
+        },
+        {
+          "step": 2,
+          "action": "Perform action per criterion: Payment form accepts valid credit card",
+          "expectedResult": "Action completes without errors"
+        },
+        {
+          "step": 3,
+          "action": "Verify result",
+          "expectedResult": "Payment form accepts valid credit card"
+        }
+      ],
+      "expectedResult": "Payment form accepts valid credit card - PASS",
+      "created": "2026-03-22T04:00:18.758Z",
+      "tags": [
+        "automated",
+        "ui",
+        "chewy"
+      ]
+    },
+    {
+      "id": "6dad0f8a-f289-4dd0-a18b-61bac6ec5b58",
+      "story_key": "CHEW-002",
+      "title": "Test Case: Order confirmation page is displayed",
+      "description": "Verify: Order confirmation page is displayed",
+      "priority": "High",
+      "status": "Draft",
+      "steps": [
+        {
+          "step": 1,
+          "action": "Navigate to relevant page",
+          "expectedResult": "Page loads successfully"
+        },
+        {
+          "step": 2,
+          "action": "Perform action per criterion: Order confirmation page is displayed",
+          "expectedResult": "Action completes without errors"
+        },
+        {
+          "step": 3,
+          "action": "Verify result",
+          "expectedResult": "Order confirmation page is displayed"
+        }
+      ],
+      "expectedResult": "Order confirmation page is displayed - PASS",
+      "created": "2026-03-22T04:00:18.758Z",
+      "tags": [
+        "automated",
+        "ui",
+        "chewy"
+      ]
+    },
+    {
+      "id": "7b512c37-fbac-43ee-bb64-45eadb2bded2",
+      "story_key": "CHEW-002",
+      "title": "Test with slow network",
+      "description": "Verify functionality works with network throttling",
+      "priority": "Medium",
+      "status": "Draft",
+      "is_edge_case": true,
+      "steps": [
+        {
+          "step": 1,
+          "action": "Apply test condition: Verify functionality works with network throttling",
+          "expectedResult": "Condition applied"
+        },
+        {
+          "step": 2,
+          "action": "Execute main story flow",
+          "expectedResult": "Feature works as expected"
+        }
+      ],
+      "tags": [
+        "automated",
+        "ui",
+        "edge-case",
+        "chewy"
+      ]
+    },
+    {
+      "id": "63f86881-3c4e-45f7-9991-b58249bec3d9",
+      "story_key": "CHEW-002",
+      "title": "Test with mobile viewport",
+      "description": "Verify responsive design works on mobile devices",
+      "priority": "High",
+      "status": "Draft",
+      "is_edge_case": true,
+      "steps": [
+        {
+          "step": 1,
+          "action": "Apply test condition: Verify responsive design works on mobile devices",
+          "expectedResult": "Condition applied"
+        },
+        {
+          "step": 2,
+          "action": "Execute main story flow",
+          "expectedResult": "Feature works as expected"
+        }
+      ],
+      "tags": [
+        "automated",
+        "ui",
+        "edge-case",
+        "chewy"
+      ]
+    },
+    {
+      "id": "63d1daa9-addc-497a-8ea3-3e559117a9cf",
+      "story_key": "CHEW-002",
+      "title": "Test with invalid input",
+      "description": "Verify system handles invalid user input gracefully",
+      "priority": "Medium",
+      "status": "Draft",
+      "is_edge_case": true,
+      "steps": [
+        {
+          "step": 1,
+          "action": "Apply test condition: Verify system handles invalid user input gracefully",
+          "expectedResult": "Condition applied"
+        },
+        {
+          "step": 2,
+          "action": "Execute main story flow",
+          "expectedResult": "Feature works as expected"
+        }
+      ],
+      "tags": [
+        "automated",
+        "ui",
+        "edge-case",
+        "chewy"
+      ]
+    },
+    {
+      "id": "ea0fe40c-c92b-4c4f-8b1e-8f8842752032",
+      "story_key": "CHEW-002",
+      "title": "Test with rapid clicks",
+      "description": "Verify system prevents duplicate submissions with double-click",
+      "priority": "Low",
+      "status": "Draft",
+      "is_edge_case": true,
+      "steps": [
+        {
+          "step": 1,
+          "action": "Apply test condition: Verify system prevents duplicate submissions with double-click",
+          "expectedResult": "Condition applied"
+        },
+        {
+          "step": 2,
+          "action": "Execute main story flow",
+          "expectedResult": "Feature works as expected"
+        }
+      ],
+      "tags": [
+        "automated",
+        "ui",
+        "edge-case",
+        "chewy"
+      ]
+    }
+  ],
+  "generated": "2026-03-22T04:00:18.758Z",
+  "total_count": 8
+}
